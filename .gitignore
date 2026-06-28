@@ -1,0 +1,26 @@
+# Virtual Environment
+CNN/
+venv/
+.venv/
+env/
+
+# Python Cache & Compiled Code
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Datasets & Downloads
+data/
+Faces/
+*.npz
+
+# Generated Output & Plots
+*.png
+*.gif
+
+# IDE / Editor Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
